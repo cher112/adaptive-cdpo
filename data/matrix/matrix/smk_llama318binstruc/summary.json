@@ -1,0 +1,46 @@
+{
+  "id": "smk_llama318binstruc",
+  "spec": {
+    "id": "smk_llama318binstruc",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "method": "vanilla",
+    "steps": 3,
+    "epochs": 1,
+    "train_n": 64,
+    "do_gsm8k": false,
+    "do_brier": false
+  },
+  "eps_bar": 0.31798393852898005,
+  "train_eps": {
+    "mean": 0.31798393852898005,
+    "var": 0.014192075895907848,
+    "min": 0.10278402491725178,
+    "max": 0.45842951678320015,
+    "n": 64
+  },
+  "train_total_tokens": 22223,
+  "train_last": {
+    "step": 2,
+    "method": "vanilla",
+    "num_pairs": 8,
+    "num_tokens": 8165,
+    "learning_rate": 1.666666666666667e-05,
+    "dpo_beta": 0.1,
+    "alpha_min": 0.10278402491725178,
+    "alpha_max": 0.45842951678320015,
+    "clock_cycle:unique": 6616268.0,
+    "loss:sum": 2.8747031465172768,
+    "accuracy": 0.625,
+    "margin": 0.031103990972042084,
+    "chosen_reward": -0.05101217329502106,
+    "rejected_reward": -0.08211616426706314,
+    "dpo_loss": 0.6799083948135376,
+    "vanilla_dpo_loss": 0.6799083948135376,
+    "mean_alpha": 0.0
+  },
+  "timings_secs": {
+    "wall": 67.2
+  },
+  "gsm8k": null,
+  "brier": null
+}

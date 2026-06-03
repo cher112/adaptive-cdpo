@@ -1,0 +1,47 @@
+{
+  "id": "smk_sigma",
+  "spec": {
+    "id": "smk_sigma",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "method": "adaptive",
+    "sigma_est": 0.1,
+    "steps": 3,
+    "epochs": 1,
+    "train_n": 64,
+    "do_gsm8k": false,
+    "do_brier": false
+  },
+  "eps_bar": 0.31769787495255913,
+  "train_eps": {
+    "mean": 0.31769787495255913,
+    "var": 0.018968917284540213,
+    "min": 0.001,
+    "max": 0.49,
+    "n": 64
+  },
+  "train_total_tokens": 22223,
+  "train_last": {
+    "step": 2,
+    "method": "adaptive",
+    "num_pairs": 8,
+    "num_tokens": 8165,
+    "learning_rate": 1.666666666666667e-05,
+    "dpo_beta": 0.1,
+    "alpha_min": 0.001,
+    "alpha_max": 0.49,
+    "clock_cycle:unique": 6616263.0,
+    "loss:sum": 2.002818798646331,
+    "accuracy": 0.75,
+    "margin": 0.003585685044527054,
+    "chosen_reward": -0.05572507902979851,
+    "rejected_reward": -0.05931076407432556,
+    "dpo_loss": 0.6889420747756958,
+    "vanilla_dpo_loss": 0.694339394569397,
+    "mean_alpha": 0.3622596263885498
+  },
+  "timings_secs": {
+    "wall": 66.9
+  },
+  "gsm8k": null,
+  "brier": null
+}

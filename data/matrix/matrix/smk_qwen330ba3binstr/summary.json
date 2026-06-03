@@ -1,0 +1,51 @@
+{
+  "id": "smk_qwen330ba3binstr",
+  "spec": {
+    "id": "smk_qwen330ba3binstr",
+    "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "method": "vanilla",
+    "steps": 3,
+    "epochs": 1,
+    "train_n": 64,
+    "do_gsm8k": false,
+    "do_brier": false
+  },
+  "eps_bar": 0.31798393852898005,
+  "train_eps": {
+    "mean": 0.31798393852898005,
+    "var": 0.014192075895907848,
+    "min": 0.10278402491725178,
+    "max": 0.45842951678320015,
+    "n": 64
+  },
+  "train_total_tokens": 22270,
+  "train_last": {
+    "step": 2,
+    "method": "vanilla",
+    "num_pairs": 8,
+    "num_tokens": 8270,
+    "learning_rate": 1.666666666666667e-05,
+    "dpo_beta": 0.1,
+    "alpha_min": 0.10278402491725178,
+    "alpha_max": 0.45842951678320015,
+    "e_frac_with_tokens:mean": 0.974609375,
+    "loss:sum": 3.896046796158771,
+    "e_max_violation:mean": 3.798307418823242,
+    "e_max_violation:max": 6.895525932312012,
+    "e_min_violation:mean": -0.9991536140441895,
+    "clock_cycle:unique": 2672248.0,
+    "e_frac_oversubscribed:mean": 0.416015625,
+    "accuracy": 0.375,
+    "margin": -0.10344457626342773,
+    "chosen_reward": -0.025791548192501068,
+    "rejected_reward": 0.07765303552150726,
+    "dpo_loss": 0.7567687034606934,
+    "vanilla_dpo_loss": 0.7567687034606934,
+    "mean_alpha": 0.0
+  },
+  "timings_secs": {
+    "wall": 69.0
+  },
+  "gsm8k": null,
+  "brier": null
+}

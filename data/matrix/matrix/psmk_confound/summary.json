@@ -1,0 +1,47 @@
+{
+  "id": "psmk_confound",
+  "spec": {
+    "id": "psmk_confound",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "method": "adaptive",
+    "alpha_mode": "confound",
+    "steps": 3,
+    "epochs": 1,
+    "train_n": 64,
+    "do_gsm8k": false,
+    "do_brier": false
+  },
+  "eps_bar": 0.31798393852898005,
+  "train_eps": {
+    "mean": 0.31798393852898005,
+    "var": 0.014192075895907848,
+    "min": 0.10278402491725178,
+    "max": 0.45842951678320015,
+    "n": 64
+  },
+  "train_total_tokens": 22223,
+  "train_last": {
+    "step": 2,
+    "method": "adaptive",
+    "num_pairs": 8,
+    "num_tokens": 8165,
+    "learning_rate": 1.666666666666667e-05,
+    "dpo_beta": 0.1,
+    "alpha_min": 0.15886910488091516,
+    "alpha_max": 0.45842951678320015,
+    "loss:sum": 1.2464679600670934,
+    "clock_cycle:unique": 6618868.0,
+    "accuracy": 0.875,
+    "margin": 0.041321005672216415,
+    "chosen_reward": -0.018629804253578186,
+    "rejected_reward": -0.0599508062005043,
+    "dpo_loss": 0.6858078241348267,
+    "vanilla_dpo_loss": 0.6739479899406433,
+    "mean_alpha": 0.39051228761672974
+  },
+  "timings_secs": {
+    "wall": 59.4
+  },
+  "gsm8k": null,
+  "brier": null
+}

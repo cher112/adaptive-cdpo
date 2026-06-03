@@ -1,0 +1,16 @@
+{
+  "cap_usd": 150.0,
+  "rate_usd_per_1k_tokens": null,
+  "spent_usd": 0.0,
+  "remaining_usd": 150.0,
+  "entries": [
+    {
+      "gate": "g0-calib",
+      "label": "8B-Instruct adaptive 80steps + gsm8k200 + brier128",
+      "tokens": 549442,
+      "est_usd": 0.0,
+      "actual_usd": null,
+      "note": "train~1357s gsm8k~21s brier~313s wall~1691s"
+    }
+  ]
+}

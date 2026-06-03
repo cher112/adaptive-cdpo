@@ -1,0 +1,58 @@
+{
+  "id": "core_qwen38b_adaptive",
+  "spec": {
+    "id": "core_qwen38b_adaptive",
+    "model": "Qwen/Qwen3-8B",
+    "method": "adaptive"
+  },
+  "eps_bar": 0.30238402198287134,
+  "train_eps": {
+    "mean": 0.30238402198287134,
+    "var": 0.014583067717870126,
+    "min": 0.055549260157611746,
+    "max": 0.45842951678320015,
+    "n": 640
+  },
+  "train_total_tokens": 1334569,
+  "train_last": {
+    "step": 199,
+    "method": "adaptive",
+    "num_pairs": 8,
+    "num_tokens": 5853,
+    "learning_rate": 2.5000000000000025e-07,
+    "dpo_beta": 0.1,
+    "alpha_min": 0.15886910488091516,
+    "alpha_max": 0.4174297935376853,
+    "loss:sum": -0.03478470304980874,
+    "clock_cycle:unique": 2911249.0,
+    "accuracy": 1.0,
+    "margin": 0.9480654001235962,
+    "chosen_reward": 1.059871792793274,
+    "rejected_reward": 0.11180629581212997,
+    "dpo_loss": 0.5645464658737183,
+    "vanilla_dpo_loss": 0.34610506892204285,
+    "mean_alpha": 0.2631329894065857
+  },
+  "timings_secs": {
+    "wall": 2359.4,
+    "gsm8k_secs": 37.3,
+    "brier_secs": 188.8
+  },
+  "gsm8k": {
+    "score": 0.005,
+    "score_completed": 1.0,
+    "num_correct": 1.0,
+    "num_examples": 200.0,
+    "num_completed": 1.0,
+    "num_truncated": 199.0,
+    "num_errors": 0.0,
+    "time_seconds": 37.236878740000066
+  },
+  "brier": {
+    "n": 256,
+    "mean_q": 0.5667211731860513,
+    "brier_vs_soft": 0.03133791318553321,
+    "brier_vs_label": 0.1979781561029882,
+    "var_eps_hat": 0.01577979927056963
+  }
+}

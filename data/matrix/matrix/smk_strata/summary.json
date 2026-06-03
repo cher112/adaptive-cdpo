@@ -1,0 +1,47 @@
+{
+  "id": "smk_strata",
+  "spec": {
+    "id": "smk_strata",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "method": "adaptive",
+    "stratum": "high_var",
+    "n_per_stratum": 64,
+    "steps": 3,
+    "epochs": 1,
+    "do_gsm8k": false,
+    "do_brier": false
+  },
+  "eps_bar": 0.3032622077039201,
+  "train_eps": {
+    "mean": 0.3032622077039201,
+    "var": 0.03756827321549244,
+    "min": 0.055549260157611746,
+    "max": 0.45842951678320015,
+    "n": 64
+  },
+  "train_total_tokens": 22076,
+  "train_last": {
+    "step": 2,
+    "method": "adaptive",
+    "num_pairs": 8,
+    "num_tokens": 6837,
+    "learning_rate": 1.666666666666667e-05,
+    "dpo_beta": 0.1,
+    "alpha_min": 0.055549260157611746,
+    "alpha_max": 0.45842951678320015,
+    "loss:sum": -0.6984672383405268,
+    "clock_cycle:unique": 6616262.0,
+    "accuracy": 0.75,
+    "margin": 0.09276948869228363,
+    "chosen_reward": 0.0276467427611351,
+    "rejected_reward": -0.06512274593114853,
+    "dpo_loss": 0.6658021211624146,
+    "vanilla_dpo_loss": 0.6495569944381714,
+    "mean_alpha": 0.21016183495521545
+  },
+  "timings_secs": {
+    "wall": 61.8
+  },
+  "gsm8k": null,
+  "brier": null
+}

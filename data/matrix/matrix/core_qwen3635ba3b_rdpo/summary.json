@@ -1,0 +1,63 @@
+{
+  "id": "core_qwen3635ba3b_rdpo",
+  "spec": {
+    "id": "core_qwen3635ba3b_rdpo",
+    "model": "Qwen/Qwen3.6-35B-A3B",
+    "method": "rdpo"
+  },
+  "eps_bar": 0.30238402198287134,
+  "train_eps": {
+    "mean": 0.30238402198287134,
+    "var": 0.014583067717870126,
+    "min": 0.055549260157611746,
+    "max": 0.45842951678320015,
+    "n": 640
+  },
+  "train_total_tokens": 1349516,
+  "train_last": {
+    "step": 199,
+    "method": "rdpo",
+    "num_pairs": 8,
+    "num_tokens": 6011,
+    "learning_rate": 2.5000000000000025e-07,
+    "dpo_beta": 0.1,
+    "alpha_min": 0.15886910488091516,
+    "alpha_max": 0.4174297935376853,
+    "clock_cycle:unique": 5825382.0,
+    "loss:sum": -40.60249328613281,
+    "e_max_violation:max": 22.466312408447266,
+    "e_frac_oversubscribed:mean": 0.318359375,
+    "e_min_violation:mean": -0.9965397119522095,
+    "e_frac_with_tokens:mean": 0.968554675579071,
+    "e_max_violation:mean": 9.677225112915039,
+    "accuracy": 1.0,
+    "margin": 44.20798873901367,
+    "chosen_reward": -12.217323303222656,
+    "rejected_reward": -56.42530822753906,
+    "dpo_loss": -48.08892059326172,
+    "vanilla_dpo_loss": 1.4918023225618526e-06,
+    "mean_eps": 0.2631329894065857
+  },
+  "timings_secs": {
+    "wall": 6357.1,
+    "gsm8k_secs": 42.8,
+    "brier_secs": 239.0
+  },
+  "gsm8k": {
+    "score": 0.0,
+    "score_completed": 0.0,
+    "num_correct": 0.0,
+    "num_examples": 200.0,
+    "num_completed": 0.0,
+    "num_truncated": 200.0,
+    "num_errors": 0.0,
+    "time_seconds": 42.686250697000105
+  },
+  "brier": {
+    "n": 256,
+    "mean_q": 0.6372459348626602,
+    "brier_vs_soft": 0.22209792214822824,
+    "brier_vs_label": 0.3373735330949326,
+    "var_eps_hat": 0.01577979927056963
+  }
+}

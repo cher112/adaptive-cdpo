@@ -1,0 +1,47 @@
+{
+  "id": "psmk_shuffled",
+  "spec": {
+    "id": "psmk_shuffled",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "method": "adaptive",
+    "alpha_mode": "shuffled",
+    "steps": 3,
+    "epochs": 1,
+    "train_n": 64,
+    "do_gsm8k": false,
+    "do_brier": false
+  },
+  "eps_bar": 0.31798393852898005,
+  "train_eps": {
+    "mean": 0.31798393852898005,
+    "var": 0.014192075895907848,
+    "min": 0.10278402491725178,
+    "max": 0.45842951678320015,
+    "n": 64
+  },
+  "train_total_tokens": 22223,
+  "train_last": {
+    "step": 2,
+    "method": "adaptive",
+    "num_pairs": 8,
+    "num_tokens": 8165,
+    "learning_rate": 1.666666666666667e-05,
+    "dpo_beta": 0.1,
+    "alpha_min": 0.11920292202211755,
+    "alpha_max": 0.45842951678320015,
+    "clock_cycle:unique": 6618869.0,
+    "loss:sum": 0.7977689765393734,
+    "accuracy": 0.75,
+    "margin": 0.018886655569076538,
+    "chosen_reward": -0.04050559177994728,
+    "rejected_reward": -0.05939224362373352,
+    "dpo_loss": 0.6982961893081665,
+    "vanilla_dpo_loss": 0.6859079003334045,
+    "mean_alpha": 0.3080858588218689
+  },
+  "timings_secs": {
+    "wall": 69.5
+  },
+  "gsm8k": null,
+  "brier": null
+}

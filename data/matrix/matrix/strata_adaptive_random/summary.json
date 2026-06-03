@@ -1,0 +1,60 @@
+{
+  "id": "strata_adaptive_random",
+  "spec": {
+    "id": "strata_adaptive_random",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "method": "adaptive",
+    "stratum": "random",
+    "n_per_stratum": 640
+  },
+  "eps_bar": 0.30517531119972546,
+  "train_eps": {
+    "mean": 0.30517531119972546,
+    "var": 0.014889913985086762,
+    "min": 0.055549260157611746,
+    "max": 0.45842951678320015,
+    "n": 640
+  },
+  "train_total_tokens": 1355192,
+  "train_last": {
+    "step": 199,
+    "method": "adaptive",
+    "num_pairs": 8,
+    "num_tokens": 8145,
+    "learning_rate": 2.5000000000000025e-07,
+    "dpo_beta": 0.1,
+    "alpha_min": 0.2374580283439025,
+    "alpha_max": 0.45842951678320015,
+    "clock_cycle:unique": 6643912.0,
+    "loss:sum": 0.7492950558662415,
+    "accuracy": 0.875,
+    "margin": 0.7011571526527405,
+    "chosen_reward": 0.6538056135177612,
+    "rejected_reward": -0.04735145717859268,
+    "dpo_loss": 0.6940295100212097,
+    "vanilla_dpo_loss": 0.4990803003311157,
+    "mean_alpha": 0.3572138249874115
+  },
+  "timings_secs": {
+    "wall": 3273.4,
+    "gsm8k_secs": 19.2,
+    "brier_secs": 271.8
+  },
+  "gsm8k": {
+    "score": 0.845,
+    "score_completed": 0.8578680203045685,
+    "num_correct": 169.0,
+    "num_examples": 200.0,
+    "num_completed": 197.0,
+    "num_truncated": 3.0,
+    "num_errors": 0.0,
+    "time_seconds": 19.1366842110001
+  },
+  "brier": {
+    "n": 256,
+    "mean_q": 0.5592116840886546,
+    "brier_vs_soft": 0.03720571742932172,
+    "brier_vs_label": 0.20832168354667557,
+    "var_eps_hat": 0.01577979927056963
+  }
+}

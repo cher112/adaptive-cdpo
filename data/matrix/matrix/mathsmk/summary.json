@@ -1,0 +1,47 @@
+{
+  "id": "mathsmk",
+  "spec": {
+    "id": "mathsmk",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "method": "adaptive",
+    "dataset": "math",
+    "steps": 3,
+    "epochs": 1,
+    "train_n": 64,
+    "do_gsm8k": false,
+    "do_brier": false
+  },
+  "eps_bar": 0.2364202377983821,
+  "train_eps": {
+    "mean": 0.2364202377983821,
+    "var": 0.003398942897528682,
+    "min": 0.11920292202211755,
+    "max": 0.33924363123418283,
+    "n": 64
+  },
+  "train_total_tokens": 15885,
+  "train_last": {
+    "step": 2,
+    "method": "adaptive",
+    "num_pairs": 8,
+    "num_tokens": 5288,
+    "learning_rate": 1.666666666666667e-05,
+    "dpo_beta": 0.1,
+    "alpha_min": 0.20860852732604496,
+    "alpha_max": 0.2689414213699951,
+    "loss:sum": 0.48446521162986755,
+    "clock_cycle:unique": 6618829.0,
+    "accuracy": 0.375,
+    "margin": 0.0029994966462254524,
+    "chosen_reward": 0.009148786775767803,
+    "rejected_reward": 0.0061492919921875,
+    "dpo_loss": 0.6919474005699158,
+    "vanilla_dpo_loss": 0.6919934749603271,
+    "mean_alpha": 0.22369174659252167
+  },
+  "timings_secs": {
+    "wall": 71.8
+  },
+  "gsm8k": null,
+  "brier": null
+}

@@ -1,0 +1,7 @@
+numpy
+torch
+matplotlib
+datasets
+# Real-model training/eval additionally needs `modal` and the Tinker SDK
+# (`tinker`, `tinker_cookbook`); the local simulation, figures, and unit tests
+# do not require them.

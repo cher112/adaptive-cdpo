@@ -1,0 +1,18 @@
+{
+  "name": "gsm8k",
+  "score": 0.025,
+  "num_examples": 200,
+  "num_correct": 5,
+  "num_errors": 0,
+  "num_truncated": 195,
+  "metrics": {
+    "total_ac_tokens": 102050,
+    "total_ob_tokens": 16854,
+    "total_turns": 200,
+    "turns_per_episode": 1.0,
+    "ac_tokens_per_turn": 510.25,
+    "ob_tokens_per_turn": 84.27
+  },
+  "time_seconds": 41.475563999999395,
+  "pass_at_k": {}
+}
